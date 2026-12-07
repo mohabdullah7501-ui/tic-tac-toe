@@ -9,3 +9,6 @@ Open index.html in your browser. Players take turns clicking the squares.
 - HTML
 - CSS
 - JavaScript
+
+## Author
+Mohammad Abdullah
