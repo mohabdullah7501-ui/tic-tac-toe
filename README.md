@@ -12,3 +12,6 @@ Open index.html in your browser. Players take turns clicking the squares.
 
 ## Author
 Mohammad Abdullah
+
+## Play it live :-
+https://mohabdullah7501-ui.github.io/tic-tac-toe/
